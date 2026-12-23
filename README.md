@@ -1,27 +1,58 @@
-<a href="https://minhduckx2004.github.io/"><img src="hinh/dau-trang.svg" width="100%" alt="Nguyễn Minh Đức. Tôi làm hệ thống AI, rồi đo xem nó sai ở đâu."></a>
+<a href="https://minhduckx2004.github.io/"><img src="hinh/dau-trang.svg" width="100%" alt="Nguyễn Minh Đức, DevOps/AI Monitoring"></a>
 
-Hình trên vẽ lại một thí nghiệm mô phỏng của tôi: camera chỉ cần lệch khoảng 0,3 độ là ghép thêm camera đã tệ hơn không ghép. Bạn tự kéo thử được ở **[minhduckx2004.github.io](https://minhduckx2004.github.io/)**, cùng video demo và số đo của các dự án dưới đây.
+Tôi làm DevOps và giám sát hệ thống AI: biết sớm khi có sự cố, và để agent tìm ra chỗ hỏng. Bạn tự gây sự cố thử được ở **[minhduckx2004.github.io](https://minhduckx2004.github.io/)**, có cả video demo.
 
 <br>
-
-<a href="https://minhduckx2004.github.io/#maphub"><img src="hinh/maphub.svg" width="100%" alt="MAPHub"></a>
-
-Phần mềm soạn đề Toán cho giáo viên: chụp đề cũ, tách từng câu, xuất đề mới sang Word với công thức sửa được. Tôi làm một mình, có 1.288 bài kiểm thử tự động cho phần máy chủ.
 
 <a href="https://minhduckx2004.github.io/#sentinel"><img src="hinh/sentinel.svg" width="100%" alt="Sentinel"></a>
 
-Đội agent AI điều tra sự cố của một hệ thống thanh toán, rồi nhắn cho người trực nguyên nhân kèm bằng chứng. Trong lab, cả 10 sự cố đều được chỉ đúng nguyên nhân ở hạng 1.
+Hệ thống giám sát có đội agent AI trực cùng, dựng trong lab với dữ liệu thanh toán giả.
 
-<a href="https://minhduckx2004.github.io/#p087"><img src="hinh/p-087.svg" width="100%" alt="P-087, Real2Sim Studio"></a>
+- Cảnh báo theo ngân sách lỗi (SLO) và theo log bất thường
+- Prometheus, Loki, Tempo, Grafana chạy trên Kubernetes hoặc Docker Compose
+- Đội agent đọc log, số đo, trace, lịch sử triển khai rồi xếp hạng nguyên nhân
+- Cổng MCP chỉ cho đọc, che dữ liệu cá nhân, giới hạn chi phí từng sự cố
+- Tin nhắn Teams cho người trực, kèm bằng chứng và bước xử lý
+- 14 kịch bản diễn tập sự cố bấm nút
 
-Từ video nhà kho dựng thành cảnh 3D cho robot tập chạy. Bài nhóm ở VinUni AI20K; tôi góp nhiều nhất ở phần tách vật, vùng va chạm và kiểm tra kết quả.
+<a href="https://minhduckx2004.github.io/#llm"><img src="hinh/giam-sat-llm.svg" width="100%" alt="Giám sát LLM"></a>
 
-<a href="https://minhduckx2004.github.io/#vinai"><img src="hinh/phep-do.svg" width="100%" alt="Bốn phép đo"></a>
+Theo dõi một chatbot để biết nó chậm, tốn hay sai ở bước nào.
 
-Bốn thí nghiệm nhỏ: camera lệch bao nhiêu thì có hại, dữ liệu hỏng làm trợ lý tra cứu tệ đi bao nhiêu, thước đo có nhận ra câu trả lời sai không, và cách tách một trang đề Toán.
+- Trace từng bước trên Langfuse: tìm tài liệu, sinh chữ, token, chi phí
+- Log có cấu trúc, đã xoá dữ liệu cá nhân, mỗi yêu cầu một mã theo dõi
+- SLO cho độ trễ và bảng theo dõi sáu ô
+- Đổi hoặc lùi phiên bản prompt không cần sửa mã
+
+<a href="https://minhduckx2004.github.io/#im-lang"><img src="hinh/loi-im-lang.svg" width="100%" alt="Lỗi im lặng"></a>
+
+Tôi cố ý làm hỏng dữ liệu, thước đo và cảm biến để xem bộ kiểm có nhận ra không.
+
+- Bộ kiểm dữ liệu cho RAG, bắt được mất bản ghi, ghép nhầm và tóm tắt bị cắt
+- Kiểm thước đo chất lượng câu trả lời, tìm ra thước đo nào bị câu sai qua mặt
+- [fusetrack](https://github.com/minhduckx2004/fusetrack): tự phát hiện và sửa camera lắp lệch góc
+
+<a href="https://minhduckx2004.github.io/#maphub"><img src="hinh/maphub.svg" width="100%" alt="MAPHub"></a>
+
+Phần mềm soạn đề Toán cho giáo viên trên Windows, tôi tự làm từ giao diện đến đóng gói.
+
+- Tách ảnh, PDF, Word thành từng câu hỏi
+- Ngân hàng câu hỏi, tạo đề theo ma trận, trộn mã, đề riêng cho từng học sinh
+- Xuất Word với công thức MathType sửa được
+- Vẽ hình, giải đề, xuất video bài giảng, tự dừng khi chạm ngân sách AI
+
+<a href="https://minhduckx2004.github.io/#twinhouse"><img src="hinh/twinhouse.svg" width="100%" alt="TwinHouse"></a>
+
+Bản sao 3D của nhà kho dựng từ video, để robot tập chạy trước. Đây là phần của tôi trong dự án nhóm Real2Sim Studio.
+
+- Tách vật và tạo vùng va chạm ngay trên laptop Windows, card đồ hoạ 4 GB
+- Sửa vùng va chạm trên giao diện, mỗi lần sửa là một phiên bản
+- Chặn phát hành khi cảnh còn lỗi, kèm báo cáo đo độ đúng
 
 <br>
 
-**Tôi hay dùng** Python, FastAPI, TypeScript, React, Docker, Prometheus, Grafana, và Claude cho phần agent.
+**Công cụ khác** [MacWin](https://github.com/minhduckx2004/MacWin) biến Windows thành giao diện kiểu macOS. [TroLy](https://github.com/minhduckx2004/TroLy) là ô chat trên màn hình nền để mở ứng dụng, tìm file và nhắc việc. [detoan-ocr](https://github.com/minhduckx2004/detoan-ocr) biến PDF đề Toán thành ngân hàng câu hỏi.
 
-<sub>In English: I build AI systems, then measure where they fail. Exam authoring for maths teachers, incident investigation agents, video to 3D simulation, and sensor fusion.</sub>
+**Tôi hay dùng** Kubernetes, Docker, Prometheus, Grafana, Loki, Tempo, Alertmanager, Langfuse, Claude Agent SDK, MCP, Python, FastAPI, TypeScript, Rust.
+
+<sub>In English: DevOps and AI monitoring. SLO alerting, log, metric and trace pipelines, and AI agents that investigate incidents.</sub>
