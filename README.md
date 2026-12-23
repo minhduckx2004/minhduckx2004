@@ -2,6 +2,19 @@
 
 Tôi làm DevOps và giám sát hệ thống AI: biết sớm khi có sự cố, và để agent tìm ra chỗ hỏng. Bạn tự gây sự cố thử được ở **[minhduckx2004.github.io](https://minhduckx2004.github.io/)**, có cả video demo.
 
+### Repo chính
+
+| | |
+|---|---|
+| [Real2Sim Studio](https://github.com/minhduckx2004/Real2Sim_DATN_20224954) | Từ video nhà kho thành cảnh 3D cho robot. Dự án nhóm, phần của tôi là TwinHouse |
+| [VeKyThuat2Sim](https://github.com/minhduckx2004/VeKyThuat2Sim) | Bản vẽ kỹ thuật 2D thành mô hình 3D chính xác, tự đối chiếu và cảnh báo chỗ sai |
+| [MAPHub](https://github.com/minhduckx2004/MD-Map) | Bộ cài phần mềm soạn đề Toán cho giáo viên |
+| [hocTiengAnh](https://github.com/minhduckx2004/hocTiengAnh) | Sổ từ vựng Anh, Trung: AI điền nghĩa, ôn bằng thẻ lặp lại ngắt quãng |
+| [MacWin](https://github.com/minhduckx2004/MacWin) | Giao diện kiểu macOS cho Windows, viết bằng Rust |
+| [TroLy](https://github.com/minhduckx2004/TroLy) | Ô chat trên màn hình nền: mở ứng dụng, tìm file, nhắc việc |
+| [detoan-ocr](https://github.com/minhduckx2004/detoan-ocr) | PDF đề Toán thành ngân hàng câu hỏi có đáp án |
+| [fusetrack](https://github.com/minhduckx2004/fusetrack) | Theo dõi xe bằng LiDAR và camera, tự sửa góc lắp lệch |
+
 <br>
 
 <a href="https://minhduckx2004.github.io/#sentinel"><img src="hinh/sentinel.svg" width="100%" alt="Sentinel"></a>
@@ -50,8 +63,6 @@ Bản sao 3D của nhà kho dựng từ video, để robot tập chạy trước
 - Chặn phát hành khi cảnh còn lỗi, kèm báo cáo đo độ đúng
 
 <br>
-
-**Công cụ khác** [MacWin](https://github.com/minhduckx2004/MacWin) biến Windows thành giao diện kiểu macOS. [TroLy](https://github.com/minhduckx2004/TroLy) là ô chat trên màn hình nền để mở ứng dụng, tìm file và nhắc việc. [detoan-ocr](https://github.com/minhduckx2004/detoan-ocr) biến PDF đề Toán thành ngân hàng câu hỏi.
 
 **Tôi hay dùng** Kubernetes, Docker, Prometheus, Grafana, Loki, Tempo, Alertmanager, Langfuse, Claude Agent SDK, MCP, Python, FastAPI, TypeScript, Rust.
 
